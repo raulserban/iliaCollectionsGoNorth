@@ -154,6 +154,13 @@ def publish_story(schedule, posted, posted_path, now):
         return
     key, d = due[0]
     dd = datetime.date.fromisoformat(d)
+    # Safety net: if a story already went out today, don't post another one.
+    live = api("GET", f"{IG_USER_ID}/stories", {"fields": "timestamp"}).get("data", [])
+    for st in live:
+        ts = datetime.datetime.strptime(st["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TZ)
+        if ts.date() == dd and not DRY_RUN:
+            log(f"A story was already posted today at {ts:%H:%M}. Skipping.")
+            return
     image = next((p.get("story") for p in schedule if p["date"] == d and p.get("story")),
                  f"stories/{dd.day:02d}.jpg")
     log(f"Story for {d} | dry_run={DRY_RUN}")
