@@ -1,0 +1,51 @@
+name: Publish Go North post
+
+on:
+  schedule:
+    # Posts are due at 08:30, 13:30 and 20:30 Bucharest (times live in schedule.json).
+    # GitHub often starts cron runs late, so we check every 30 minutes from
+    # 07:15 to 23:45 Bucharest (05:15-21:45 UTC in winter). A run that finds
+    # nothing due stops; the first run after a post's time publishes it.
+    - cron: "15,45 5-21 * * *"
+  workflow_dispatch:
+    inputs:
+      post_code:
+        description: "Post code to publish, e.g. 04.2 (leave empty = next due post)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Test only (create the container, do NOT publish)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish to Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841436317512489"
+          POST_CODE: ${{ github.event.inputs.post_code }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+        run: python3 publish.py
+
+      - name: Save posting log
+        run: |
+          if [ -n "$(git status --porcelain posted.json)" ]; then
+            git config user.name "iliaCollections bot"
+            git config user.email "actions@github.com"
+            git add posted.json
+            git commit -m "Posted $(python3 -c 'import json;print(max(json.load(open("posted.json"))))')"
+            git push
+          fi

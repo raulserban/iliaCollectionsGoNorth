@@ -1,0 +1,653 @@
+[
+  {
+    "code": "01.1",
+    "title": "Friluftsliv",
+    "date": "2027-01-01",
+    "time": "08:30",
+    "caption": "Friluftsliv — open-air living.\n\nNature isn't a place you visit. It's home.\n\n#friluftsliv #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "01.2",
+    "title": "Lagom",
+    "date": "2027-01-01",
+    "time": "13:30",
+    "caption": "Lagom — just the right amount.\n\nNot too much. Not too little. Just enough.\n\n#lagom #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "01.3",
+    "title": "Hygge",
+    "date": "2027-01-01",
+    "time": "20:30",
+    "caption": "Hygge — the art of coziness.\n\nHappiness isn't something big. It's a candle, a blanket, and a little quiet.\n\n#hygge #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "02.1",
+    "title": "Gökotta",
+    "date": "2027-01-02",
+    "time": "08:30",
+    "caption": "Gökotta — waking early to hear the first birds.\n\nWake up a little earlier. Let the birds speak first.\n\n#gokotta #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "02.2",
+    "title": "Fika",
+    "date": "2027-01-02",
+    "time": "13:30",
+    "caption": "Fika — a pause for coffee and company.\n\nStop. Pour a coffee. The world can wait ten minutes.\n\n#fika #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "02.3",
+    "title": "Peiskos",
+    "date": "2027-01-02",
+    "time": "20:30",
+    "caption": "Peiskos — coziness by the fireplace.\n\nSome evenings need nothing more than a fire and nowhere to be.\n\n#peiskos #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "03.1",
+    "title": "Sisu",
+    "date": "2027-01-03",
+    "time": "08:30",
+    "caption": "Sisu — quiet inner strength.\n\nStrength isn't loud. Sometimes it's just getting up again.\n\n#sisu #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "03.2",
+    "title": "Pyt",
+    "date": "2027-01-03",
+    "time": "13:30",
+    "caption": "Pyt — never mind, let it go.\n\nSpilled coffee. Missed bus. Pyt. Let it go and keep going.\n\n#pyt #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "03.3",
+    "title": "Þetta reddast",
+    "date": "2027-01-03",
+    "time": "20:30",
+    "caption": "Þetta reddast — it will all work out.\n\nWhatever it is, it will work out. It usually does.\n\n#thettareddast #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "04.1",
+    "title": "Morgonstund har guld i mund",
+    "date": "2027-01-04",
+    "time": "08:30",
+    "caption": "Morgonstund har guld i mund — the morning hour has gold in its mouth.\n\nThe first quiet hour of the day is worth more than gold.\n\n#swedishproverb #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "04.2",
+    "title": "Ut på tur, aldri sur",
+    "date": "2027-01-04",
+    "time": "13:30",
+    "caption": "Ut på tur, aldri sur — out on a trip, never grumpy.\n\nBad mood? Put on your boots. It rarely survives a walk.\n\n#utpaturaldrisur #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "04.3",
+    "title": "Hyggekrog",
+    "date": "2027-01-04",
+    "time": "20:30",
+    "caption": "Hyggekrog — a cozy nook.\n\nEveryone needs a small corner of the world that is only for resting.\n\n#hyggekrog #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "05.1",
+    "title": "Det finnes ikke dårlig vær, bare dårlige klær",
+    "date": "2027-01-05",
+    "time": "08:30",
+    "caption": "Det finnes ikke dårlig vær, bare dårlige klær — there's no bad weather, only bad clothes.\n\nThere is no bad weather. Only the wrong sweater.\n\n#friluftsliv #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "05.2",
+    "title": "Jokamiehenoikeus",
+    "date": "2027-01-05",
+    "time": "13:30",
+    "caption": "Jokamiehenoikeus — everyone's right to roam nature.\n\nThe forest belongs to everyone who walks it gently.\n\n#jokamiehenoikeus #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "05.3",
+    "title": "Mångata",
+    "date": "2027-01-05",
+    "time": "20:30",
+    "caption": "Mångata — the road of moonlight on water.\n\nEven the darkest night leaves a path of light.\n\n#mangata #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "06.1",
+    "title": "Hiljaa hyvä tulee",
+    "date": "2027-01-06",
+    "time": "08:30",
+    "caption": "Hiljaa hyvä tulee — good things come slowly.\n\nSlowly, quietly, good things arrive.\n\n#finnishproverb #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "06.2",
+    "title": "Smultronställe",
+    "date": "2027-01-06",
+    "time": "13:30",
+    "caption": "Smultronställe — wild strawberry place' — your own special spot.\n\nFind your wild strawberry place. Go back to it often.\n\n#smultronstalle #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "06.3",
+    "title": "Koselig",
+    "date": "2027-01-06",
+    "time": "20:30",
+    "caption": "Koselig — warm, cozy, pleasant.\n\nA warm light in a window is an invitation to slow down.\n\n#koselig #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "07.1",
+    "title": "Hávamál",
+    "date": "2027-01-07",
+    "time": "08:30",
+    "caption": "Hávamál, verse 68 — the sayings of the High One.\n\nFire, sunlight, good health. The Vikings knew what was truly worth having.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "07.2",
+    "title": "Arbejdsglæde",
+    "date": "2027-01-07",
+    "time": "13:30",
+    "caption": "Arbejdsglæde — joy in your work.\n\nWork isn't only what you do. It's how it feels while you do it.\n\n#arbejdsglaede #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "07.3",
+    "title": "Löyly",
+    "date": "2027-01-07",
+    "time": "20:30",
+    "caption": "Löyly — the steam rising from the sauna stones.\n\nBreathe in the warmth. Let the day melt away.\n\n#loyly #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "08.1",
+    "title": "Ingen ko på isen",
+    "date": "2027-01-08",
+    "time": "08:30",
+    "caption": "Ingen ko på isen — no cow on the ice' — nothing to worry about.\n\nRelax. There's no cow on the ice.\n\n#ingenkopaisen #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "08.2",
+    "title": "Dugnad",
+    "date": "2027-01-08",
+    "time": "13:30",
+    "caption": "Dugnad — working together for the common good.\n\nMany hands, one goal, and coffee afterwards.\n\n#dugnad #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "08.3",
+    "title": "Fredagsmys",
+    "date": "2027-01-08",
+    "time": "20:30",
+    "caption": "Fredagsmys — cozy Friday night in.\n\nThe week is done. Blankets on, phone away.\n\n#fredagsmys #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "09.1",
+    "title": "Overskud",
+    "date": "2027-01-09",
+    "time": "08:30",
+    "caption": "Overskud — having energy to spare.\n\nRest first. Kindness and energy grow from what's left over.\n\n#overskud #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "09.2",
+    "title": "Delad glädje är dubbel glädje",
+    "date": "2027-01-09",
+    "time": "13:30",
+    "caption": "Delad glädje är dubbel glädje — shared joy is double joy.\n\nShared joy is double joy. Shared sorrow is half sorrow.\n\n#swedishproverb #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "09.3",
+    "title": "Kaamos",
+    "date": "2027-01-09",
+    "time": "20:30",
+    "caption": "Kaamos — the polar night.\n\nEven in the long dark, the snow keeps the light for you.\n\n#kaamos #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "10.1",
+    "title": "Joik",
+    "date": "2027-01-10",
+    "time": "08:30",
+    "caption": "Joik — a song that doesn't describe someone — it becomes them.\n\nDon't just remember the people you love. Carry their song with you.\n\n#joik #sapmi #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "10.2",
+    "title": "Søndagstur",
+    "date": "2027-01-10",
+    "time": "13:30",
+    "caption": "Søndagstur — the Sunday walk.\n\nNo destination. Just a walk, a thermos, and the week falling off your shoulders.\n\n#sondagstur #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "10.3",
+    "title": "Mys",
+    "date": "2027-01-10",
+    "time": "20:30",
+    "caption": "Mys — the act of getting cozy.\n\nTonight, the only plan is to be comfortable.\n\n#mys #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "11.1",
+    "title": "Hávamál",
+    "date": "2027-01-11",
+    "time": "08:30",
+    "caption": "Hávamál, verse 23 — the sayings of the High One.\n\nWorrying all night won't solve tomorrow. Sleep. The morning brings clearer eyes.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "11.2",
+    "title": "Metsä",
+    "date": "2027-01-11",
+    "time": "13:30",
+    "caption": "Metsä — the forest — Finland's sanctuary.\n\nWhen the mind is loud, go where the trees are quiet.\n\n#metsa #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "11.3",
+    "title": "Lykke",
+    "date": "2027-01-11",
+    "time": "20:30",
+    "caption": "Lykke — happiness.\n\nHappiness is rarely found. It's usually noticed.\n\n#lykke #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "12.1",
+    "title": "Livsnjutare",
+    "date": "2027-01-12",
+    "time": "08:30",
+    "caption": "Livsnjutare — someone who truly enjoys life.\n\nBe someone who notices the good things. That's the whole secret.\n\n#livsnjutare #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "12.2",
+    "title": "Hytteliv",
+    "date": "2027-01-12",
+    "time": "13:30",
+    "caption": "Hytteliv — cabin life.\n\nLess space, fewer things, more life.\n\n#hytteliv #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "12.3",
+    "title": "Heiti potturinn",
+    "date": "2027-01-12",
+    "time": "20:30",
+    "caption": "Heiti potturinn — the hot pot — Iceland's outdoor warm-water ritual.\n\nSteam rising, cold air, warm water. Every problem gets smaller here.\n\n#heitipotturinn #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "13.1",
+    "title": "Oma maa mansikka, muu maa mustikka",
+    "date": "2027-01-13",
+    "time": "08:30",
+    "caption": "Oma maa mansikka, muu maa mustikka — your own land is a strawberry, other lands are blueberries.\n\nWherever you go, home tastes the sweetest.\n\n#finnishproverb #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "13.2",
+    "title": "Tjugondag Knut",
+    "date": "2027-01-13",
+    "time": "13:30",
+    "caption": "Tjugondag Knut — Jan 13 — the day Swedes say goodbye to Christmas.\n\nPack away the lights, keep the warmth. A new season begins.\n\n#tjugondagknut #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "13.3",
+    "title": "Samvær",
+    "date": "2027-01-13",
+    "time": "20:30",
+    "caption": "Samvær — being together.\n\nThe best moments rarely have a plan. Just people and time.\n\n#samvaer #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "14.1",
+    "title": "Morgengry",
+    "date": "2027-01-14",
+    "time": "08:30",
+    "caption": "Morgengry — the first light of dawn.\n\nEvery dawn quietly says: you get to start again.\n\n#morgengry #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "14.2",
+    "title": "Allemansrätten",
+    "date": "2027-01-14",
+    "time": "13:30",
+    "caption": "Allemansrätten — the right of public access to nature.\n\nNature is open to all of us. Walk in, leave nothing, take the calm with you.\n\n#allemansratten #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "14.3",
+    "title": "Revontulet",
+    "date": "2027-01-14",
+    "time": "20:30",
+    "caption": "Revontulet — fox fires' — the northern lights.\n\nLegend says a fox sweeps sparks into the sky. Some nights it dances just for you.\n\n#revontulet #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "15.1",
+    "title": "Hávamál",
+    "date": "2027-01-15",
+    "time": "08:30",
+    "caption": "Hávamál, verse 47 — the sayings of the High One.\n\nWalk alone and you lose your way. Find a friend, and you are rich.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "15.2",
+    "title": "Fællesskab",
+    "date": "2027-01-15",
+    "time": "13:30",
+    "caption": "Fællesskab — community, belonging.\n\nWe are warmer together.\n\n#faellesskab #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "15.3",
+    "title": "Fredagshygge",
+    "date": "2027-01-15",
+    "time": "20:30",
+    "caption": "Fredagshygge — cozy Friday.\n\nFriday rule: candles on, plans off.\n\n#fredagshygge #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "16.1",
+    "title": "Ta det lugnt",
+    "date": "2027-01-16",
+    "time": "08:30",
+    "caption": "Ta det lugnt — take it easy.\n\nBreathe out. Take it easy. The day is long and kind.\n\n#tadetlugnt #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "16.2",
+    "title": "Talkoot",
+    "date": "2027-01-16",
+    "time": "13:30",
+    "caption": "Talkoot — neighbors working together.\n\nWork is lighter when it's shared.\n\n#talkoot #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "16.3",
+    "title": "Lopapeysa",
+    "date": "2027-01-16",
+    "time": "20:30",
+    "caption": "Lopapeysa — the Icelandic wool sweater.\n\nSome warmth is knitted by hand and passed down.\n\n#lopapeysa #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "17.1",
+    "title": "Vinterbading",
+    "date": "2027-01-17",
+    "time": "08:30",
+    "caption": "Vinterbading — winter sea swimming.\n\nCold water, warm heart. Courage feels amazing afterwards.\n\n#vinterbading #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "17.2",
+    "title": "Den, der venter på noget godt, venter ikke forgæves",
+    "date": "2027-01-17",
+    "time": "13:30",
+    "caption": "Den, der venter på noget godt, venter ikke forgæves — the one who waits for something good doesn't wait in vain.\n\nWaiting for something good is never wasted time.\n\n#danishproverb #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "17.3",
+    "title": "Gluggaveður",
+    "date": "2027-01-17",
+    "time": "20:30",
+    "caption": "Gluggaveður — window weather' — beautiful to watch from inside.\n\nSome weather is best enjoyed through a window, with tea.\n\n#gluggavedur #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "18.1",
+    "title": "Hiljaisuus",
+    "date": "2027-01-18",
+    "time": "08:30",
+    "caption": "Hiljaisuus — silence.\n\nSilence isn't empty. It's full of answers.\n\n#hiljaisuus #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "18.2",
+    "title": "Matpakke",
+    "date": "2027-01-18",
+    "time": "13:30",
+    "caption": "Matpakke — the simple packed lunch.\n\nA simple sandwich tastes like a feast on top of a mountain.\n\n#matpakke #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "18.3",
+    "title": "Livsglæde",
+    "date": "2027-01-18",
+    "time": "20:30",
+    "caption": "Livsglæde — joy of life.\n\nJoy doesn't need a reason. It just needs room.\n\n#livsglaede #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "19.1",
+    "title": "Orka",
+    "date": "2027-01-19",
+    "time": "08:30",
+    "caption": "Orka — to have the energy for something.\n\nYou don't have to orka everything. Choose what really matters.\n\n#orka #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "19.2",
+    "title": "Hugarró",
+    "date": "2027-01-19",
+    "time": "13:30",
+    "caption": "Hugarró — peace of mind.\n\nPeace of mind is the only luxury worth chasing.\n\n#hugarro #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "19.3",
+    "title": "Kúra",
+    "date": "2027-01-19",
+    "time": "20:30",
+    "caption": "Kúra — to snuggle in and stay in.\n\nStay under the blanket a little longer. Whatever it is, it can wait.\n\n#kura #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "20.1",
+    "title": "Hávamál",
+    "date": "2027-01-20",
+    "time": "08:30",
+    "caption": "Hávamál, verse 59 — the sayings of the High One.\n\nRise early, start small. Half the day's treasure belongs to the early.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "20.2",
+    "title": "Skärgård",
+    "date": "2027-01-20",
+    "time": "13:30",
+    "caption": "Skärgård — the archipelago.\n\nThousands of small islands, one big calm.\n\n#skargard #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "20.3",
+    "title": "Hjemme",
+    "date": "2027-01-20",
+    "time": "20:30",
+    "caption": "Hjemme — home.\n\nHome is the feeling when you take your shoes off.\n\n#hjemme #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "21.1",
+    "title": "Mørketid",
+    "date": "2027-01-21",
+    "time": "08:30",
+    "caption": "Mørketid — the dark season.\n\nWhen the sun rests, the light comes from within — candles, friends, stories.\n\n#morketid #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "21.2",
+    "title": "Mökki",
+    "date": "2027-01-21",
+    "time": "13:30",
+    "caption": "Mökki — the lakeside cottage.\n\nEveryone needs a place where the clock doesn't matter.\n\n#mokki #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "21.3",
+    "title": "Borta bra men hemma bäst",
+    "date": "2027-01-21",
+    "time": "20:30",
+    "caption": "Borta bra men hemma bäst — away is good, but home is best.\n\nIt's wonderful to travel. It's even better to come home.\n\n#swedishproverb #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "22.1",
+    "title": "Der er ingen ting, der er så slemt, at det ikke er godt for noget",
+    "date": "2027-01-22",
+    "time": "08:30",
+    "caption": "Der er ingen ting, der er så slemt, at det ikke er godt for noget — nothing is so bad that it isn't good for something.\n\nEven a bad day leaves something good behind.\n\n#danishproverb #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "22.2",
+    "title": "The eight seasons",
+    "date": "2027-01-22",
+    "time": "13:30",
+    "caption": "The eight seasons — the Sámi year has eight seasons, not four.\n\nLife has more seasons than four. Every one has its gift.\n\n#samiculture #sapmi #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "22.3",
+    "title": "Kos",
+    "date": "2027-01-22",
+    "time": "20:30",
+    "caption": "Kos — the art of a cozy moment.\n\nLight a candle. That's where kos begins.\n\n#kos #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "23.1",
+    "title": "Utsikt",
+    "date": "2027-01-23",
+    "time": "08:30",
+    "caption": "Utsikt — the view.\n\nClimb a little higher. The view is always worth it.\n\n#utsikt #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "23.2",
+    "title": "Kahvitauko",
+    "date": "2027-01-23",
+    "time": "13:30",
+    "caption": "Kahvitauko — the sacred Finnish coffee break.\n\nThe work will wait. The coffee won't stay warm.\n\n#kahvitauko #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "23.3",
+    "title": "Þorrablót",
+    "date": "2027-01-23",
+    "time": "20:30",
+    "caption": "Þorrablót — the midwinter feast of Þorri.\n\nIn the deepest winter, gather people around a table.\n\n#thorrablot #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "24.1",
+    "title": "Hávamál",
+    "date": "2027-01-24",
+    "time": "08:30",
+    "caption": "Hávamál, verse 119 — the sayings of the High One.\n\nHave a friend you trust? Visit often. Paths no one walks grow over with grass.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "24.2",
+    "title": "Frisk luft",
+    "date": "2027-01-24",
+    "time": "13:30",
+    "caption": "Frisk luft — fresh air.\n\nOpen the window. Fresh air fixes more than you think.\n\n#friskluft #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "24.3",
+    "title": "Saunarauha",
+    "date": "2027-01-24",
+    "time": "20:30",
+    "caption": "Saunarauha — the peace of the sauna.\n\nIn the sauna, no one is in a hurry.\n\n#saunarauha #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "25.1",
+    "title": "Sólarkaffi",
+    "date": "2027-01-25",
+    "time": "08:30",
+    "caption": "Sólarkaffi — sun coffee' — welcoming the sun back.\n\nAfter weeks behind the mountains, the sun comes back. Make pancakes. Celebrate.\n\n#solarkaffi #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "25.2",
+    "title": "Kanelbulle",
+    "date": "2027-01-25",
+    "time": "13:30",
+    "caption": "Kanelbulle — the cinnamon bun.\n\nSome days are saved by something small and sweet.\n\n#kanelbulle #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "25.3",
+    "title": "Glad i",
+    "date": "2027-01-25",
+    "time": "20:30",
+    "caption": "Glad i — to be fond of' — the gentle way to say love.\n\nSay it more often: I'm fond of you.\n\n#gladi #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "26.1",
+    "title": "Onni",
+    "date": "2027-01-26",
+    "time": "08:30",
+    "caption": "Onni — happiness — and luck.\n\nIn Finnish, luck and happiness share one word. Maybe they're the same thing.\n\n#onni #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "26.2",
+    "title": "Stearinlys",
+    "date": "2027-01-26",
+    "time": "13:30",
+    "caption": "Stearinlys — candles, any day of the week.\n\nWhy wait for a special occasion? Light the candle now.\n\n#stearinlys #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "26.3",
+    "title": "Jólabókaflóð",
+    "date": "2027-01-26",
+    "time": "20:30",
+    "caption": "Jólabókaflóð — the 'Christmas book flood.\n\nThe best nights end with a good book and nowhere to be.\n\n#jolabokaflod #iceland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "27.1",
+    "title": "Turglede",
+    "date": "2027-01-27",
+    "time": "08:30",
+    "caption": "Turglede — the joy of being out on a trip.\n\nHappiness is often just around the next bend of the trail.\n\n#turglede #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "27.2",
+    "title": "Joka kuuseen kurkottaa, se katajaan kapsahtaa",
+    "date": "2027-01-27",
+    "time": "13:30",
+    "caption": "Joka kuuseen kurkottaa, se katajaan kapsahtaa — reach for the spruce and you fall into the juniper.\n\nAim high, but stay grounded. The tallest trees grow slowly.\n\n#finnishproverb #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "27.3",
+    "title": "Hjertevarm",
+    "date": "2027-01-27",
+    "time": "20:30",
+    "caption": "Hjertevarm — warm-hearted.\n\nBe the kind of warm that people remember.\n\n#hjertevarm #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "28.1",
+    "title": "Efter regn kommer solsken",
+    "date": "2027-01-28",
+    "time": "08:30",
+    "caption": "Efter regn kommer solsken — after rain comes sunshine.\n\nAfter rain comes sunshine. Always has, always will.\n\n#swedishproverb #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "28.2",
+    "title": "Midnattssol",
+    "date": "2027-01-28",
+    "time": "13:30",
+    "caption": "Midnattssol — the midnight sun.\n\nSix months from now, the sun won't set at all. Hold on to that.\n\n#midnattssol #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "28.3",
+    "title": "Tähtitaivas",
+    "date": "2027-01-28",
+    "time": "20:30",
+    "caption": "Tähtitaivas — the starry sky.\n\nLook up tonight. Feeling small can be a comfort.\n\n#tahtitaivas #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "29.1",
+    "title": "Hávamál",
+    "date": "2027-01-29",
+    "time": "08:30",
+    "caption": "Hávamál, verse 54 — the sayings of the High One.\n\nBe wise, but not too wise. A light heart is worth more than all the answers.\n\n#havamal #vikings #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "29.2",
+    "title": "Promenad",
+    "date": "2027-01-29",
+    "time": "13:30",
+    "caption": "Promenad — the midday walk.\n\nLeave the desk. Twenty minutes of sky changes the afternoon.\n\n#promenad #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "29.3",
+    "title": "Fredagstaco",
+    "date": "2027-01-29",
+    "time": "20:30",
+    "caption": "Fredagstaco — Norway's beloved taco Friday.\n\nTraditions don't need to be old. Just loved.\n\n#fredagstaco #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "30.1",
+    "title": "Ro",
+    "date": "2027-01-30",
+    "time": "08:30",
+    "caption": "Ro — calm, peace and quiet.\n\nA small word for a big calm.\n\n#ro #denmark #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "30.2",
+    "title": "Pulkka",
+    "date": "2027-01-30",
+    "time": "13:30",
+    "caption": "Pulkka — the sled.\n\nNobody is too old to slide down a hill.\n\n#pulkka #finland #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "30.3",
+    "title": "Blåtimen",
+    "date": "2027-01-30",
+    "time": "20:30",
+    "caption": "Blåtimen — the blue hour.\n\nBetween day and night there's an hour made only of blue. Stop and watch it.\n\n#blatimen #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "31.1",
+    "title": "Ögonblick",
+    "date": "2027-01-31",
+    "time": "08:30",
+    "caption": "Ögonblick — a moment — literally 'an eye-blink.\n\nLife is made of eye-blinks. Notice them.\n\n#ogonblick #sweden #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "31.2",
+    "title": "Skiføre",
+    "date": "2027-01-31",
+    "time": "13:30",
+    "caption": "Skiføre — perfect skiing conditions.\n\nFresh snow, blue sky, a free afternoon. Some days are gifts.\n\n#skifore #norway #nordicwisdom #slowliving #wellbeing"
+  },
+  {
+    "code": "31.3",
+    "title": "Kiitos",
+    "date": "2027-01-31",
+    "time": "20:30",
+    "caption": "Kiitos — thank you.\n\nOne month done. Thank you for slowing down with us.\n\n#kiitos #finland #nordicwisdom #slowliving #wellbeing"
+  }
+]
