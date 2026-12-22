@@ -30,6 +30,7 @@ TOKEN = os.environ["IG_TOKEN"].strip()
 IG_USER_ID = os.environ.get("IG_USER_ID", "17841436317512489").strip()
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 POST_CODE = os.environ.get("POST_CODE", "").strip()
+STORY_TEST = os.environ.get("STORY_TEST", "").strip()  # day number, e.g. 1: test that day's story
 
 
 def log(msg):
@@ -77,11 +78,7 @@ def due_at(p):
     return datetime.datetime(d.year, d.month, d.day, hh, mm, tzinfo=TZ)
 
 
-def main():
-    schedule = json.load(open(os.path.join(HERE, "schedule.json")))
-    posted_path = os.path.join(HERE, "posted.json")
-    posted = json.load(open(posted_path)) if os.path.exists(posted_path) else {}
-    now = datetime.datetime.now(TZ)
+def publish_post(schedule, posted, posted_path, now):
 
     if POST_CODE:
         post = next((p for p in schedule if p["code"] == POST_CODE), None)
@@ -98,7 +95,7 @@ def main():
             return
         post = min(due, key=due_at)
         # Catch-up safety: keep at least 90 minutes between posts.
-        last = max((v.get("timestamp") or "" for v in posted.values()), default="")
+        last = max((v.get("timestamp") or "" for k, v in posted.items() if not k.startswith("story-")), default="")
         if last:
             last_dt = datetime.datetime.strptime(last, "%Y-%m-%dT%H:%M:%S%z")
             if now - last_dt < MIN_GAP:
@@ -137,6 +134,62 @@ def main():
                     "permalink": info.get("permalink"), "timestamp": info.get("timestamp")}
     with open(posted_path, "w") as f:
         json.dump(posted, f, indent=2, ensure_ascii=False)
+
+
+STORY_TIME = (8, 45)  # daily story (the morning post, 9:16) at 08:45 Bucharest
+
+
+def publish_story(schedule, posted, posted_path, now):
+    """Post today's story: stories/DD.jpg, the 9:16 version of the morning post."""
+    days = sorted({p["date"] for p in schedule})
+    due = []
+    for d in days:
+        dd = datetime.date.fromisoformat(d)
+        at = datetime.datetime(dd.year, dd.month, dd.day, *STORY_TIME, tzinfo=TZ)
+        key = f"story-{dd.day:02d}" if dd.month == 1 else f"story-{d}"
+        # only today's story: a missed story is skipped, never posted on another day
+        if at <= now and dd == now.date() and key not in posted:
+            due.append((key, d))
+    if not due:
+        return
+    key, d = due[0]
+    dd = datetime.date.fromisoformat(d)
+    image = next((p.get("story") for p in schedule if p["date"] == d and p.get("story")),
+                 f"stories/{dd.day:02d}.jpg")
+    log(f"Story for {d} | dry_run={DRY_RUN}")
+    c = api("POST", f"{IG_USER_ID}/media", {"image_url": f"{REPO_RAW}/{image}", "media_type": "STORIES"})
+    log(f"  story container {c['id']}")
+    wait_finished(c["id"])
+    if DRY_RUN:
+        log("DRY RUN OK (story) - nothing was published.")
+        return
+    media = api("POST", f"{IG_USER_ID}/media_publish", {"creation_id": c["id"]})
+    log(f"PUBLISHED story for {d}: media {media['id']}")
+    posted[key] = {"title": f"Story {d}", "media_id": media["id"],
+                   "timestamp": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")}
+    with open(posted_path, "w") as f:
+        json.dump(posted, f, indent=2, ensure_ascii=False)
+
+
+def main():
+    schedule = json.load(open(os.path.join(HERE, "schedule.json")))
+    posted_path = os.path.join(HERE, "posted.json")
+    posted = json.load(open(posted_path)) if os.path.exists(posted_path) else {}
+    now = datetime.datetime.now(TZ)
+    if STORY_TEST:
+        publish_story_test(schedule)
+        return
+    publish_post(schedule, posted, posted_path, now)
+    if not POST_CODE:
+        publish_story(schedule, posted, posted_path, now)
+
+
+def publish_story_test(schedule):
+    """Manual test: create a story container for day STORY_TEST, never publish."""
+    image = f"stories/{int(STORY_TEST):02d}.jpg"
+    c = api("POST", f"{IG_USER_ID}/media", {"image_url": f"{REPO_RAW}/{image}", "media_type": "STORIES"})
+    wait_finished(c["id"])
+    log(f"STORY TEST OK - container {c['id']} ready for {image}, nothing was published.")
 
 
 if __name__ == "__main__":

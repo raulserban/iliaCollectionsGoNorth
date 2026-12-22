@@ -4,13 +4,17 @@ on:
   schedule:
     # Posts are due at 08:30, 13:30 and 20:30 Bucharest (times live in schedule.json).
     # GitHub often starts cron runs late, so we check every 30 minutes from
-    # 07:15 to 23:45 Bucharest (05:15-21:45 UTC in winter). A run that finds
+    # 07:15 to 23:45 Bucharest. Each run also posts today's story (from 08:45) if not done yet. (05:15-21:45 UTC in winter). A run that finds
     # nothing due stops; the first run after a post's time publishes it.
     - cron: "15,45 5-21 * * *"
   workflow_dispatch:
     inputs:
       post_code:
         description: "Post code to publish, e.g. 04.2 (leave empty = next due post)"
+        required: false
+        default: ""
+      story_test:
+        description: "Test a story instead: day number 1-31 (never publishes)"
         required: false
         default: ""
       dry_run:
@@ -37,6 +41,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841436317512489"
           POST_CODE: ${{ github.event.inputs.post_code }}
+          STORY_TEST: ${{ github.event.inputs.story_test }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
         run: python3 publish.py
 
