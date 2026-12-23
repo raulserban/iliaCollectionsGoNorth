@@ -17,6 +17,10 @@ on:
         description: "Test a story instead: day number 1-31 (never publishes)"
         required: false
         default: ""
+      reel_id:
+        description: "Reel to publish, e.g. R03 (leave empty = whatever reel is due)"
+        required: false
+        default: ""
       dry_run:
         description: "Test only (create the container, do NOT publish)"
         type: boolean
@@ -39,6 +43,7 @@ jobs:
           ref: main   # always the latest posted.json, even if the run waited in the queue
 
       - name: Publish to Instagram
+        if: ${{ !(github.event_name == 'workflow_dispatch' && github.event.inputs.reel_id != '' && github.event.inputs.post_code == '') }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: "17841436317512489"
@@ -47,12 +52,29 @@ jobs:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
         run: python3 publish.py
 
+      - name: Publish reel
+        if: ${{ always() && !(github.event_name == 'workflow_dispatch' && (github.event.inputs.post_code != '' || github.event.inputs.story_test != '') && github.event.inputs.reel_id == '') }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841436317512489"
+          REEL_ID: ${{ github.event.inputs.reel_id }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
+        run: python3 publish_reel.py
+
       - name: Save posting log
+        if: always()
         run: |
+          git config user.name "iliaCollections bot"
+          git config user.email "actions@github.com"
           if [ -n "$(git status --porcelain posted.json)" ]; then
-            git config user.name "iliaCollections bot"
-            git config user.email "actions@github.com"
             git add posted.json
             git commit -m "Posted $(python3 -c 'import json;print(max(json.load(open("posted.json"))))')"
+          fi
+          if [ -n "$(git status --porcelain posted_reels.json)" ]; then
+            git add posted_reels.json
+            git commit -m "Posted reel"
+          fi
+          if [ -n "$(git log origin/main..HEAD --oneline)" ]; then
+            git pull --rebase
             git push
           fi
