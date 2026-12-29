@@ -40,6 +40,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
+        with:
           ref: main   # always the latest posted.json, even if the run waited in the queue
 
       - name: Publish to Instagram
